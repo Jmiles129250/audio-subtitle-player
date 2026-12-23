@@ -1,0 +1,27 @@
+# 密钥与个人配置（绝不入库）
+.apikey
+.asrmodel
+.localmodel
+.hotwords
+.state.json
+.netrc
+.env
+*.key
+*.pem
+
+# 运行时产物
+.tmp/
+__pycache__/
+*.pyc
+server.log
+.server.log
+.server.pid
+*.bak
+
+# 旧版备份 / 个人目录
+.旧版展示图备份/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+node_modules/
